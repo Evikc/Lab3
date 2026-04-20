@@ -1,0 +1,52 @@
+.nav {
+    background: linear-gradient(to bottom, #e1e1e1, rgb(208, 208, 208));
+    border-radius: 4px;
+    width: 220px;
+    box-shadow: 5px 3px rgb(165, 165, 165);
+}
+
+/* Стиль для всех пунктов (основных и подменю) */
+.nav .menu-link,
+.nav .submenu-link {
+    text-align: center;
+    text-decoration: none;
+    display: block;
+    font-size: 20px;
+    color: black;
+    background: linear-gradient(to bottom, #e3e3e3, rgb(239, 239, 239));
+    border-style: solid;
+    border-width: 0 0.5px 0 0;
+    border-radius: 4px;
+    padding: 13px 35px;
+    margin: 2px 1px;
+}
+
+/* Основные пункты – жирные, заглавные */
+.nav .menu-link {
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Пункты вложенного подменю – обычные, без капса, чуть мельче */
+.nav .submenu-link {
+    font-weight: normal;
+    text-transform: none;
+    font-size: 18px;        /* чуть меньше, чтобы визуально отделить */
+    padding-left: 50px;     /* отступ для вложенности */
+}
+
+/* Ховер для всех */
+.nav .menu-link:hover,
+.nav .submenu-link:hover {
+    background: linear-gradient(to bottom, rgb(204, 204, 204), rgb(145, 145, 145));
+}
+
+/* Подменю скрыто по умолчанию */
+.nav .submenu {
+    display: none;
+}
+
+/* Показываем при наведении */
+.nav .menu-parent:hover .submenu {
+    display: block;
+}

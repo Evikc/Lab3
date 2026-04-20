@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="task2_style.css">
+</head>
+
+<body>
+
+<div class="header">
+    Menu design
+</div>
+
+<div class="nav">
+    <!-- Пункт с выпадающим меню: Главная -->
+    <div>
+        <a class="pt" href="#">Главная</a>
+        <div class="drop">
+            <!-- Первый пункт с ТРЕТЬИМ уровнем вложенности -->
+            <div class="drop_item_wrapper">
+                <a class="drop_item" href="#">Главная страница</a>
+                <div class="subdrop">
+                    <a class="subdrop_item" href="#">Подраздел 1</a>
+                    <a class="subdrop_item" href="#">Подраздел 2</a>
+                    <a class="subdrop_item" href="#">Подраздел 3</a>
+                </div>
+            </div>
+            <a class="drop_item" href="#">Контакты</a>
+            <a class="drop_item" href="#">О Нас</a>
+        </div>
+    </div>
+
+    <!-- Обычная ссылка -->
+    <a class="pt" href="#">Отделы продаж</a>
+
+    <!-- Пункт с выпадающим меню: Поставщики (исправлена структура) -->
+    <div>
+        <a class="pt" href="#">Поставщики</a>
+        <div class="drop">
+            <a class="drop_item" href="#">ООО "Дизайн"</a>
+            <a class="drop_item" href="#">ООО "Арт"</a>
+            <a class="drop_item" href="#">ООО "Фотостиль"</a>
+        </div>
+    </div>
+
+    <!-- Обычные ссылки -->
+    <a class="pt" href="#">Наши услуги</a>
+    <a class="pt" href="#">Контакты</a>
+    <a class="pt" href="#">О нас</a>
+</div>
+
+</body>
+
+</html>
